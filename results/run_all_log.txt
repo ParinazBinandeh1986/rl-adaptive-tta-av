@@ -1,0 +1,644 @@
+held-out videos: 114 | checkpoint 42 | T=25 | budget=12
+  skipped: agents/bandit_ckpt42_lam0.01_prob.pt was trained with 15 observation values, the environment now has 25
+  skipped: agents/dqn_ckpt42_lam0.01_prob.pt was trained with 15 observation values, the environment now has 25
+  done: Skip (source) (100s)
+  done: Audio-BN (K) (201s)
+  done: Joint-BN (K) (302s)
+  done: Joint-BN (no budget) (405s)
+  done: Random (506s)
+  done: Oracle: reset on change (K) (608s)
+  done: bandit_lam0.01_prob_s0 (709s)
+  done: dqn_lam0.01_prob_s0 (810s)
+
+policy                                  acc %   gain  +-95%  return upd/ep |   clean   audio  visual    both | action counts ['Skip', 'Audio-BN', 'Visual-BN', 'Joint-BN', 'Reset']
+Skip (source)                           78.04  +0.00   0.00  +0.000    0.0 |   +0.00   +0.00   +0.00   +0.00 | [7500, 0, 0, 0, 0]
+Audio-BN (K)                            79.94  +1.90   0.33  +0.354   12.0 |   +0.93   +1.09   +1.52   +3.81 | [3900, 3600, 0, 0, 0]
+Joint-BN (K)                            79.64  +1.60   0.40  +0.279   12.0 |   +0.16   -0.89   +2.08   +4.70 | [3900, 0, 0, 3600, 0]
+Joint-BN (no budget)                    81.14  +3.10   0.43  +0.524   25.0 |   +0.29   +1.04   +3.19   +7.38 | [0, 0, 0, 7500, 0]
+Random                                  79.46  +1.42   0.23  +0.237   11.9 |   +0.64   +0.67   +1.18   +3.01 | [2014, 1188, 1236, 1149, 1913]
+Oracle: reset on change (K)             80.46  +2.42   0.33  +0.489   11.7 |   -0.16   +1.35   +2.58   +5.57 | [3307, 1189, 0, 2329, 675]
+bandit_lam0.01_prob_s0                  80.11  +2.07   0.32  +0.438    7.9 |   -0.04   +0.49   +2.24   +5.24 | [774, 656, 593, 1129, 4348]
+dqn_lam0.01_prob_s0                     80.17  +2.13   0.31  +0.440    9.2 |   +0.15   +0.85   +2.31   +4.90 | [3264, 493, 565, 1704, 1474]
+
+per-episode results saved to results/eval_ckpt42.csv
+gain and regime columns: accuracy gain over the source model, in points.
+Oracle uses the hidden regime: a reference, not a fair competitor.
+================ checkpoint 123 ================
+dqn_ckpt123_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.9, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.055 | acc gain over source(100) +0.20 pts | actions [6, 2, 6, 4, 7] | 18s
+ep   100 | eps 0.94 | return(100) +0.076 | acc gain over source(100) +0.65 pts | actions [7, 9, 1, 2, 6] | 36s
+ep   150 | eps 0.91 | return(100) +0.122 | acc gain over source(100) +1.23 pts | actions [6, 2, 5, 5, 7] | 54s
+ep   200 | eps 0.88 | return(100) +0.107 | acc gain over source(100) +0.91 pts | actions [9, 1, 5, 4, 6] | 72s
+ep   250 | eps 0.85 | return(100) +0.063 | acc gain over source(100) +0.52 pts | actions [7, 1, 5, 6, 6] | 90s
+ep   300 | eps 0.82 | return(100) +0.035 | acc gain over source(100) +0.59 pts | actions [9, 3, 5, 4, 4] | 108s
+ep   350 | eps 0.79 | return(100) +0.003 | acc gain over source(100) +0.46 pts | actions [9, 2, 2, 7, 5] | 125s
+ep   400 | eps 0.76 | return(100) +0.032 | acc gain over source(100) +0.29 pts | actions [4, 4, 3, 5, 9] | 143s
+ep   450 | eps 0.73 | return(100) +0.044 | acc gain over source(100) +0.25 pts | actions [9, 4, 3, 5, 4] | 160s
+ep   500 | eps 0.70 | return(100) +0.068 | acc gain over source(100) +0.58 pts | actions [8, 2, 3, 7, 5] | 178s
+ep   550 | eps 0.67 | return(100) +0.090 | acc gain over source(100) +0.72 pts | actions [7, 6, 2, 4, 6] | 196s
+ep   600 | eps 0.64 | return(100) +0.037 | acc gain over source(100) +0.40 pts | actions [10, 5, 2, 5, 3] | 213s
+ep   650 | eps 0.61 | return(100) +0.080 | acc gain over source(100) +0.64 pts | actions [5, 2, 6, 4, 8] | 231s
+ep   700 | eps 0.58 | return(100) +0.136 | acc gain over source(100) +0.92 pts | actions [6, 3, 3, 6, 7] | 249s
+ep   750 | eps 0.55 | return(100) +0.089 | acc gain over source(100) +0.56 pts | actions [6, 4, 2, 6, 7] | 266s
+ep   800 | eps 0.53 | return(100) +0.084 | acc gain over source(100) +0.56 pts | actions [6, 5, 3, 4, 7] | 284s
+ep   850 | eps 0.50 | return(100) +0.101 | acc gain over source(100) +0.68 pts | actions [7, 3, 2, 7, 6] | 302s
+ep   900 | eps 0.47 | return(100) +0.147 | acc gain over source(100) +1.14 pts | actions [6, 5, 5, 2, 7] | 319s
+ep   950 | eps 0.44 | return(100) +0.171 | acc gain over source(100) +1.35 pts | actions [7, 1, 6, 5, 6] | 337s
+ep  1000 | eps 0.41 | return(100) +0.134 | acc gain over source(100) +0.93 pts | actions [9, 2, 6, 4, 4] | 354s
+ep  1050 | eps 0.38 | return(100) +0.124 | acc gain over source(100) +0.84 pts | actions [7, 3, 3, 6, 6] | 372s
+ep  1100 | eps 0.35 | return(100) +0.204 | acc gain over source(100) +1.10 pts | actions [10, 5, 4, 3, 3] | 390s
+ep  1150 | eps 0.32 | return(100) +0.184 | acc gain over source(100) +1.00 pts | actions [5, 4, 5, 3, 8] | 407s
+ep  1200 | eps 0.29 | return(100) +0.151 | acc gain over source(100) +0.89 pts | actions [9, 3, 1, 8, 4] | 425s
+ep  1250 | eps 0.26 | return(100) +0.185 | acc gain over source(100) +1.01 pts | actions [8, 4, 4, 4, 5] | 442s
+ep  1300 | eps 0.23 | return(100) +0.186 | acc gain over source(100) +1.02 pts | actions [8, 1, 9, 2, 5] | 460s
+ep  1350 | eps 0.20 | return(100) +0.211 | acc gain over source(100) +1.38 pts | actions [10, 2, 4, 6, 3] | 478s
+ep  1400 | eps 0.17 | return(100) +0.156 | acc gain over source(100) +1.08 pts | actions [4, 5, 6, 1, 9] | 495s
+ep  1450 | eps 0.14 | return(100) +0.212 | acc gain over source(100) +1.10 pts | actions [10, 4, 1, 5, 5] | 513s
+ep  1500 | eps 0.11 | return(100) +0.252 | acc gain over source(100) +1.26 pts | actions [9, 5, 4, 3, 4] | 530s
+ep  1550 | eps 0.08 | return(100) +0.184 | acc gain over source(100) +1.10 pts | actions [8, 2, 4, 6, 5] | 548s
+ep  1600 | eps 0.05 | return(100) +0.196 | acc gain over source(100) +1.00 pts | actions [6, 4, 4, 4, 7] | 565s
+ep  1650 | eps 0.05 | return(100) +0.211 | acc gain over source(100) +0.91 pts | actions [12, 3, 3, 6, 1] | 582s
+ep  1700 | eps 0.05 | return(100) +0.169 | acc gain over source(100) +0.72 pts | actions [7, 1, 4, 7, 6] | 599s
+ep  1750 | eps 0.05 | return(100) +0.217 | acc gain over source(100) +1.18 pts | actions [11, 2, 2, 6, 4] | 616s
+ep  1800 | eps 0.05 | return(100) +0.279 | acc gain over source(100) +1.43 pts | actions [5, 4, 3, 2, 11] | 634s
+ep  1850 | eps 0.05 | return(100) +0.220 | acc gain over source(100) +0.91 pts | actions [5, 7, 1, 4, 8] | 651s
+ep  1900 | eps 0.05 | return(100) +0.187 | acc gain over source(100) +1.06 pts | actions [13, 3, 1, 2, 6] | 669s
+ep  1950 | eps 0.05 | return(100) +0.210 | acc gain over source(100) +1.13 pts | actions [15, 2, 0, 5, 3] | 686s
+ep  2000 | eps 0.05 | return(100) +0.253 | acc gain over source(100) +1.32 pts | actions [4, 11, 0, 1, 9] | 704s
+ep  2050 | eps 0.05 | return(100) +0.202 | acc gain over source(100) +1.22 pts | actions [11, 4, 3, 2, 5] | 721s
+ep  2100 | eps 0.05 | return(100) +0.141 | acc gain over source(100) +0.93 pts | actions [13, 5, 1, 3, 3] | 739s
+ep  2150 | eps 0.05 | return(100) +0.161 | acc gain over source(100) +0.94 pts | actions [10, 2, 4, 6, 3] | 756s
+ep  2200 | eps 0.05 | return(100) +0.225 | acc gain over source(100) +1.32 pts | actions [11, 4, 4, 3, 3] | 774s
+ep  2250 | eps 0.05 | return(100) +0.283 | acc gain over source(100) +1.57 pts | actions [11, 3, 0, 7, 4] | 791s
+ep  2300 | eps 0.05 | return(100) +0.271 | acc gain over source(100) +1.28 pts | actions [11, 2, 1, 7, 4] | 808s
+ep  2350 | eps 0.05 | return(100) +0.249 | acc gain over source(100) +1.19 pts | actions [7, 5, 3, 4, 6] | 826s
+ep  2400 | eps 0.05 | return(100) +0.297 | acc gain over source(100) +1.65 pts | actions [12, 1, 2, 0, 10] | 843s
+ep  2450 | eps 0.05 | return(100) +0.407 | acc gain over source(100) +2.05 pts | actions [9, 3, 1, 5, 7] | 861s
+ep  2500 | eps 0.05 | return(100) +0.400 | acc gain over source(100) +1.81 pts | actions [13, 3, 3, 2, 4] | 878s
+ep  2550 | eps 0.05 | return(100) +0.379 | acc gain over source(100) +1.87 pts | actions [14, 4, 1, 3, 3] | 896s
+ep  2600 | eps 0.05 | return(100) +0.323 | acc gain over source(100) +1.82 pts | actions [16, 1, 0, 3, 5] | 913s
+ep  2650 | eps 0.05 | return(100) +0.184 | acc gain over source(100) +1.23 pts | actions [13, 3, 4, 3, 2] | 931s
+ep  2700 | eps 0.05 | return(100) +0.261 | acc gain over source(100) +1.37 pts | actions [10, 3, 0, 1, 11] | 948s
+ep  2750 | eps 0.05 | return(100) +0.346 | acc gain over source(100) +1.68 pts | actions [15, 1, 3, 5, 1] | 966s
+ep  2800 | eps 0.05 | return(100) +0.309 | acc gain over source(100) +1.71 pts | actions [6, 3, 2, 7, 7] | 983s
+ep  2850 | eps 0.05 | return(100) +0.347 | acc gain over source(100) +1.92 pts | actions [8, 2, 3, 7, 5] | 1000s
+ep  2900 | eps 0.05 | return(100) +0.359 | acc gain over source(100) +1.74 pts | actions [7, 1, 3, 6, 8] | 1018s
+ep  2950 | eps 0.05 | return(100) +0.266 | acc gain over source(100) +1.35 pts | actions [4, 3, 2, 7, 9] | 1035s
+ep  3000 | eps 0.05 | return(100) +0.235 | acc gain over source(100) +1.34 pts | actions [14, 1, 3, 5, 2] | 1053s
+saved agents/dqn_ckpt123_lam0.01_prob_s0.pt and results/dqn_ckpt123_lam0.01_prob_s0_log.csv
+bandit_ckpt123_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.0, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.055 | acc gain over source(100) +0.20 pts | actions [6, 2, 6, 4, 7] | 17s
+ep   100 | eps 0.94 | return(100) +0.069 | acc gain over source(100) +0.58 pts | actions [7, 9, 2, 1, 6] | 34s
+ep   150 | eps 0.91 | return(100) +0.108 | acc gain over source(100) +1.07 pts | actions [6, 2, 5, 5, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.103 | acc gain over source(100) +0.92 pts | actions [9, 1, 4, 5, 6] | 69s
+ep   250 | eps 0.85 | return(100) +0.072 | acc gain over source(100) +0.62 pts | actions [6, 2, 4, 6, 7] | 87s
+ep   300 | eps 0.82 | return(100) +0.046 | acc gain over source(100) +0.47 pts | actions [8, 2, 5, 5, 5] | 104s
+ep   350 | eps 0.79 | return(100) +0.010 | acc gain over source(100) +0.40 pts | actions [7, 2, 4, 6, 6] | 122s
+ep   400 | eps 0.76 | return(100) +0.042 | acc gain over source(100) +0.51 pts | actions [6, 4, 2, 6, 7] | 139s
+ep   450 | eps 0.73 | return(100) +0.073 | acc gain over source(100) +0.60 pts | actions [8, 5, 2, 5, 5] | 157s
+ep   500 | eps 0.70 | return(100) +0.111 | acc gain over source(100) +0.91 pts | actions [7, 1, 2, 9, 6] | 174s
+ep   550 | eps 0.67 | return(100) +0.118 | acc gain over source(100) +0.89 pts | actions [8, 7, 2, 3, 5] | 192s
+ep   600 | eps 0.64 | return(100) +0.060 | acc gain over source(100) +0.39 pts | actions [9, 4, 3, 5, 4] | 209s
+ep   650 | eps 0.61 | return(100) +0.104 | acc gain over source(100) +0.76 pts | actions [5, 3, 7, 2, 8] | 227s
+ep   700 | eps 0.58 | return(100) +0.139 | acc gain over source(100) +1.09 pts | actions [6, 5, 3, 4, 7] | 244s
+ep   750 | eps 0.55 | return(100) +0.106 | acc gain over source(100) +0.77 pts | actions [9, 7, 1, 4, 4] | 261s
+ep   800 | eps 0.53 | return(100) +0.112 | acc gain over source(100) +0.72 pts | actions [6, 6, 3, 3, 7] | 279s
+ep   850 | eps 0.50 | return(100) +0.101 | acc gain over source(100) +0.71 pts | actions [7, 4, 2, 6, 6] | 296s
+ep   900 | eps 0.47 | return(100) +0.178 | acc gain over source(100) +1.30 pts | actions [4, 3, 4, 5, 9] | 314s
+ep   950 | eps 0.44 | return(100) +0.237 | acc gain over source(100) +1.63 pts | actions [5, 2, 5, 5, 8] | 331s
+ep  1000 | eps 0.41 | return(100) +0.202 | acc gain over source(100) +1.38 pts | actions [8, 3, 7, 2, 5] | 349s
+ep  1050 | eps 0.38 | return(100) +0.196 | acc gain over source(100) +1.28 pts | actions [5, 3, 5, 4, 8] | 366s
+ep  1100 | eps 0.35 | return(100) +0.249 | acc gain over source(100) +1.51 pts | actions [7, 4, 6, 2, 6] | 384s
+ep  1150 | eps 0.32 | return(100) +0.224 | acc gain over source(100) +1.37 pts | actions [6, 2, 8, 2, 7] | 401s
+ep  1200 | eps 0.29 | return(100) +0.210 | acc gain over source(100) +1.18 pts | actions [10, 6, 2, 4, 3] | 419s
+ep  1250 | eps 0.26 | return(100) +0.244 | acc gain over source(100) +1.18 pts | actions [7, 6, 1, 5, 6] | 436s
+ep  1300 | eps 0.23 | return(100) +0.238 | acc gain over source(100) +1.27 pts | actions [9, 4, 4, 3, 5] | 453s
+ep  1350 | eps 0.20 | return(100) +0.278 | acc gain over source(100) +1.72 pts | actions [9, 4, 5, 3, 4] | 471s
+ep  1400 | eps 0.17 | return(100) +0.225 | acc gain over source(100) +1.38 pts | actions [5, 7, 4, 1, 8] | 488s
+ep  1450 | eps 0.14 | return(100) +0.271 | acc gain over source(100) +1.38 pts | actions [7, 3, 5, 4, 6] | 506s
+ep  1500 | eps 0.11 | return(100) +0.362 | acc gain over source(100) +1.90 pts | actions [5, 3, 6, 2, 9] | 523s
+ep  1550 | eps 0.08 | return(100) +0.320 | acc gain over source(100) +1.70 pts | actions [8, 5, 2, 5, 5] | 541s
+ep  1600 | eps 0.05 | return(100) +0.323 | acc gain over source(100) +1.58 pts | actions [4, 4, 0, 8, 9] | 558s
+ep  1650 | eps 0.05 | return(100) +0.288 | acc gain over source(100) +1.60 pts | actions [7, 1, 5, 4, 8] | 576s
+ep  1700 | eps 0.05 | return(100) +0.236 | acc gain over source(100) +1.27 pts | actions [7, 2, 2, 5, 9] | 593s
+ep  1750 | eps 0.05 | return(100) +0.307 | acc gain over source(100) +1.57 pts | actions [9, 1, 2, 4, 9] | 610s
+ep  1800 | eps 0.05 | return(100) +0.371 | acc gain over source(100) +1.93 pts | actions [5, 3, 4, 5, 8] | 628s
+ep  1850 | eps 0.05 | return(100) +0.356 | acc gain over source(100) +1.71 pts | actions [6, 2, 1, 4, 12] | 645s
+ep  1900 | eps 0.05 | return(100) +0.305 | acc gain over source(100) +1.56 pts | actions [8, 2, 3, 4, 8] | 663s
+ep  1950 | eps 0.05 | return(100) +0.290 | acc gain over source(100) +1.49 pts | actions [12, 3, 0, 1, 9] | 680s
+ep  2000 | eps 0.05 | return(100) +0.337 | acc gain over source(100) +1.74 pts | actions [10, 6, 1, 3, 5] | 697s
+ep  2050 | eps 0.05 | return(100) +0.278 | acc gain over source(100) +1.35 pts | actions [7, 4, 2, 5, 7] | 715s
+ep  2100 | eps 0.05 | return(100) +0.190 | acc gain over source(100) +0.79 pts | actions [6, 2, 0, 4, 13] | 732s
+ep  2150 | eps 0.05 | return(100) +0.203 | acc gain over source(100) +1.01 pts | actions [10, 5, 1, 6, 3] | 750s
+ep  2200 | eps 0.05 | return(100) +0.259 | acc gain over source(100) +1.36 pts | actions [4, 1, 2, 4, 14] | 767s
+ep  2250 | eps 0.05 | return(100) +0.338 | acc gain over source(100) +1.64 pts | actions [7, 3, 2, 7, 6] | 784s
+ep  2300 | eps 0.05 | return(100) +0.372 | acc gain over source(100) +1.72 pts | actions [6, 1, 0, 1, 17] | 802s
+ep  2350 | eps 0.05 | return(100) +0.384 | acc gain over source(100) +1.81 pts | actions [11, 1, 1, 3, 9] | 819s
+ep  2400 | eps 0.05 | return(100) +0.414 | acc gain over source(100) +2.01 pts | actions [4, 0, 1, 0, 20] | 837s
+ep  2450 | eps 0.05 | return(100) +0.468 | acc gain over source(100) +2.27 pts | actions [5, 2, 3, 7, 8] | 854s
+ep  2500 | eps 0.05 | return(100) +0.485 | acc gain over source(100) +2.28 pts | actions [8, 5, 1, 5, 6] | 871s
+ep  2550 | eps 0.05 | return(100) +0.472 | acc gain over source(100) +2.36 pts | actions [13, 3, 1, 5, 3] | 889s
+ep  2600 | eps 0.05 | return(100) +0.404 | acc gain over source(100) +2.22 pts | actions [8, 2, 0, 4, 11] | 906s
+ep  2650 | eps 0.05 | return(100) +0.238 | acc gain over source(100) +1.38 pts | actions [7, 2, 4, 2, 10] | 923s
+ep  2700 | eps 0.05 | return(100) +0.278 | acc gain over source(100) +1.30 pts | actions [12, 2, 0, 1, 10] | 941s
+ep  2750 | eps 0.05 | return(100) +0.379 | acc gain over source(100) +1.76 pts | actions [7, 1, 3, 3, 11] | 958s
+ep  2800 | eps 0.05 | return(100) +0.351 | acc gain over source(100) +1.75 pts | actions [4, 4, 2, 6, 9] | 976s
+ep  2850 | eps 0.05 | return(100) +0.394 | acc gain over source(100) +1.85 pts | actions [7, 3, 2, 3, 10] | 993s
+ep  2900 | eps 0.05 | return(100) +0.373 | acc gain over source(100) +1.56 pts | actions [6, 3, 4, 5, 7] | 1010s
+ep  2950 | eps 0.05 | return(100) +0.286 | acc gain over source(100) +1.25 pts | actions [3, 1, 3, 6, 12] | 1028s
+ep  3000 | eps 0.05 | return(100) +0.304 | acc gain over source(100) +1.64 pts | actions [6, 2, 2, 4, 11] | 1045s
+saved agents/bandit_ckpt123_lam0.01_prob_s0.pt and results/bandit_ckpt123_lam0.01_prob_s0_log.csv
+held-out videos: 114 | checkpoint 123 | T=25 | budget=12
+  done: Skip (source) (99s)
+  done: Audio-BN (K) (200s)
+  done: Joint-BN (K) (301s)
+  done: Joint-BN (no budget) (404s)
+  done: Random (505s)
+  done: Oracle: reset on change (K) (606s)
+  done: bandit_lam0.01_prob_s0 (706s)
+  done: dqn_lam0.01_prob_s0 (807s)
+
+policy                                  acc %   gain  +-95%  return upd/ep |   clean   audio  visual    both | action counts ['Skip', 'Audio-BN', 'Visual-BN', 'Joint-BN', 'Reset']
+Skip (source)                           76.18  +0.00   0.00  +0.000    0.0 |   +0.00   +0.00   +0.00   +0.00 | [7500, 0, 0, 0, 0]
+Audio-BN (K)                            78.97  +2.79   0.42  +0.578   12.0 |   +0.59   +2.54   +2.38   +5.34 | [3900, 3600, 0, 0, 0]
+Joint-BN (K)                            78.78  +2.60   0.51  +0.531   12.0 |   +0.07   +0.24   +3.50   +6.23 | [3900, 0, 0, 3600, 0]
+Joint-BN (no budget)                    80.64  +4.46   0.54  +0.866   25.0 |   +0.64   +3.05   +4.59   +9.04 | [0, 0, 0, 7500, 0]
+Random                                  78.02  +1.84   0.28  +0.340   11.9 |   +0.38   +1.74   +1.63   +3.40 | [2014, 1188, 1236, 1149, 1913]
+Oracle: reset on change (K)             79.11  +2.93   0.39  +0.616   11.7 |   +0.01   +2.13   +3.19   +6.04 | [3307, 1189, 0, 2329, 675]
+bandit_lam0.01_prob_s0                  78.59  +2.41   0.40  +0.532    7.2 |   -0.03   +1.21   +2.72   +5.41 | [4487, 599, 414, 1134, 866]
+dqn_lam0.01_prob_s0                     78.60  +2.42   0.35  +0.518    8.6 |   +0.08   +1.73   +2.81   +4.79 | [3507, 486, 656, 1430, 1421]
+
+per-episode results saved to results/eval_ckpt123.csv
+gain and regime columns: accuracy gain over the source model, in points.
+Oracle uses the hidden regime: a reference, not a fair competitor.
+================ checkpoint 2024 ================
+dqn_ckpt2024_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.9, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.060 | acc gain over source(100) +0.50 pts | actions [6, 2, 6, 4, 7] | 17s
+ep   100 | eps 0.94 | return(100) +0.078 | acc gain over source(100) +0.78 pts | actions [8, 9, 1, 2, 5] | 35s
+ep   150 | eps 0.91 | return(100) +0.113 | acc gain over source(100) +0.86 pts | actions [6, 3, 4, 5, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.111 | acc gain over source(100) +0.93 pts | actions [8, 2, 4, 4, 7] | 70s
+ep   250 | eps 0.85 | return(100) +0.069 | acc gain over source(100) +0.96 pts | actions [6, 2, 4, 6, 7] | 87s
+ep   300 | eps 0.82 | return(100) +0.034 | acc gain over source(100) +0.59 pts | actions [8, 3, 5, 4, 5] | 105s
+ep   350 | eps 0.79 | return(100) +0.026 | acc gain over source(100) +0.56 pts | actions [7, 1, 4, 6, 7] | 122s
+ep   400 | eps 0.76 | return(100) +0.055 | acc gain over source(100) +0.70 pts | actions [6, 3, 2, 7, 7] | 139s
+ep   450 | eps 0.73 | return(100) +0.062 | acc gain over source(100) +0.69 pts | actions [8, 3, 4, 5, 5] | 157s
+ep   500 | eps 0.70 | return(100) +0.089 | acc gain over source(100) +0.70 pts | actions [8, 1, 5, 6, 5] | 174s
+ep   550 | eps 0.67 | return(100) +0.082 | acc gain over source(100) +0.60 pts | actions [8, 6, 2, 3, 6] | 192s
+ep   600 | eps 0.64 | return(100) +0.060 | acc gain over source(100) +0.70 pts | actions [9, 4, 2, 6, 4] | 209s
+ep   650 | eps 0.61 | return(100) +0.125 | acc gain over source(100) +1.00 pts | actions [4, 3, 7, 2, 9] | 227s
+ep   700 | eps 0.58 | return(100) +0.109 | acc gain over source(100) +0.74 pts | actions [7, 3, 2, 7, 6] | 244s
+ep   750 | eps 0.55 | return(100) +0.097 | acc gain over source(100) +0.53 pts | actions [7, 8, 1, 3, 6] | 262s
+ep   800 | eps 0.53 | return(100) +0.117 | acc gain over source(100) +0.78 pts | actions [9, 3, 6, 3, 4] | 279s
+ep   850 | eps 0.50 | return(100) +0.110 | acc gain over source(100) +0.84 pts | actions [6, 5, 3, 4, 7] | 297s
+ep   900 | eps 0.47 | return(100) +0.158 | acc gain over source(100) +0.80 pts | actions [8, 1, 4, 7, 5] | 314s
+ep   950 | eps 0.44 | return(100) +0.192 | acc gain over source(100) +1.08 pts | actions [4, 5, 2, 5, 9] | 332s
+ep  1000 | eps 0.41 | return(100) +0.190 | acc gain over source(100) +1.27 pts | actions [9, 3, 2, 7, 4] | 349s
+ep  1050 | eps 0.38 | return(100) +0.150 | acc gain over source(100) +1.11 pts | actions [9, 4, 2, 6, 4] | 367s
+ep  1100 | eps 0.35 | return(100) +0.195 | acc gain over source(100) +1.37 pts | actions [11, 3, 3, 6, 2] | 385s
+ep  1150 | eps 0.32 | return(100) +0.215 | acc gain over source(100) +1.50 pts | actions [9, 4, 4, 4, 4] | 402s
+ep  1200 | eps 0.29 | return(100) +0.181 | acc gain over source(100) +1.16 pts | actions [9, 5, 3, 4, 4] | 420s
+ep  1250 | eps 0.26 | return(100) +0.202 | acc gain over source(100) +0.83 pts | actions [9, 5, 2, 5, 4] | 437s
+ep  1300 | eps 0.23 | return(100) +0.204 | acc gain over source(100) +0.96 pts | actions [6, 6, 2, 3, 8] | 455s
+ep  1350 | eps 0.20 | return(100) +0.246 | acc gain over source(100) +1.34 pts | actions [6, 6, 2, 4, 7] | 472s
+ep  1400 | eps 0.17 | return(100) +0.220 | acc gain over source(100) +1.22 pts | actions [8, 6, 2, 4, 5] | 490s
+ep  1450 | eps 0.14 | return(100) +0.188 | acc gain over source(100) +1.02 pts | actions [10, 2, 2, 8, 3] | 507s
+ep  1500 | eps 0.11 | return(100) +0.207 | acc gain over source(100) +0.97 pts | actions [8, 2, 4, 6, 5] | 525s
+ep  1550 | eps 0.08 | return(100) +0.231 | acc gain over source(100) +1.17 pts | actions [7, 3, 6, 3, 6] | 542s
+ep  1600 | eps 0.05 | return(100) +0.259 | acc gain over source(100) +1.31 pts | actions [8, 5, 1, 6, 5] | 560s
+ep  1650 | eps 0.05 | return(100) +0.233 | acc gain over source(100) +1.25 pts | actions [9, 1, 2, 8, 5] | 577s
+ep  1700 | eps 0.05 | return(100) +0.199 | acc gain over source(100) +1.00 pts | actions [4, 1, 3, 8, 9] | 595s
+ep  1750 | eps 0.05 | return(100) +0.255 | acc gain over source(100) +1.29 pts | actions [10, 3, 2, 6, 4] | 612s
+ep  1800 | eps 0.05 | return(100) +0.265 | acc gain over source(100) +1.53 pts | actions [8, 5, 1, 6, 5] | 630s
+ep  1850 | eps 0.05 | return(100) +0.233 | acc gain over source(100) +1.40 pts | actions [4, 6, 3, 3, 9] | 647s
+ep  1900 | eps 0.05 | return(100) +0.227 | acc gain over source(100) +1.07 pts | actions [11, 4, 3, 5, 2] | 665s
+ep  1950 | eps 0.05 | return(100) +0.196 | acc gain over source(100) +0.69 pts | actions [7, 3, 4, 2, 9] | 682s
+ep  2000 | eps 0.05 | return(100) +0.228 | acc gain over source(100) +1.08 pts | actions [13, 3, 1, 5, 3] | 700s
+ep  2050 | eps 0.05 | return(100) +0.237 | acc gain over source(100) +1.21 pts | actions [10, 3, 3, 6, 3] | 717s
+ep  2100 | eps 0.05 | return(100) +0.155 | acc gain over source(100) +1.01 pts | actions [9, 1, 3, 2, 10] | 735s
+ep  2150 | eps 0.05 | return(100) +0.159 | acc gain over source(100) +1.15 pts | actions [1, 0, 5, 7, 12] | 752s
+ep  2200 | eps 0.05 | return(100) +0.241 | acc gain over source(100) +1.25 pts | actions [12, 0, 3, 7, 3] | 770s
+ep  2250 | eps 0.05 | return(100) +0.279 | acc gain over source(100) +1.46 pts | actions [7, 1, 5, 6, 6] | 787s
+ep  2300 | eps 0.05 | return(100) +0.261 | acc gain over source(100) +1.57 pts | actions [10, 3, 1, 4, 7] | 805s
+ep  2350 | eps 0.05 | return(100) +0.268 | acc gain over source(100) +1.78 pts | actions [9, 3, 5, 4, 4] | 822s
+ep  2400 | eps 0.05 | return(100) +0.305 | acc gain over source(100) +1.82 pts | actions [9, 3, 2, 3, 8] | 840s
+ep  2450 | eps 0.05 | return(100) +0.272 | acc gain over source(100) +1.32 pts | actions [6, 3, 0, 9, 7] | 857s
+ep  2500 | eps 0.05 | return(100) +0.253 | acc gain over source(100) +1.25 pts | actions [6, 5, 2, 3, 9] | 874s
+ep  2550 | eps 0.05 | return(100) +0.278 | acc gain over source(100) +1.34 pts | actions [10, 5, 3, 3, 4] | 892s
+ep  2600 | eps 0.05 | return(100) +0.253 | acc gain over source(100) +1.10 pts | actions [7, 2, 0, 6, 10] | 909s
+ep  2650 | eps 0.05 | return(100) +0.204 | acc gain over source(100) +0.91 pts | actions [9, 4, 3, 5, 4] | 927s
+ep  2700 | eps 0.05 | return(100) +0.265 | acc gain over source(100) +1.45 pts | actions [6, 7, 1, 3, 8] | 944s
+ep  2750 | eps 0.05 | return(100) +0.300 | acc gain over source(100) +1.69 pts | actions [10, 3, 1, 6, 5] | 962s
+ep  2800 | eps 0.05 | return(100) +0.271 | acc gain over source(100) +1.27 pts | actions [11, 5, 2, 5, 2] | 979s
+ep  2850 | eps 0.05 | return(100) +0.275 | acc gain over source(100) +1.37 pts | actions [12, 6, 0, 6, 1] | 997s
+ep  2900 | eps 0.05 | return(100) +0.240 | acc gain over source(100) +1.38 pts | actions [13, 2, 4, 5, 1] | 1014s
+ep  2950 | eps 0.05 | return(100) +0.183 | acc gain over source(100) +0.81 pts | actions [6, 5, 1, 6, 7] | 1032s
+ep  3000 | eps 0.05 | return(100) +0.255 | acc gain over source(100) +1.12 pts | actions [7, 4, 2, 6, 6] | 1049s
+saved agents/dqn_ckpt2024_lam0.01_prob_s0.pt and results/dqn_ckpt2024_lam0.01_prob_s0_log.csv
+bandit_ckpt2024_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.0, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.060 | acc gain over source(100) +0.52 pts | actions [5, 3, 6, 3, 8] | 17s
+ep   100 | eps 0.94 | return(100) +0.073 | acc gain over source(100) +0.74 pts | actions [8, 8, 2, 2, 5] | 35s
+ep   150 | eps 0.91 | return(100) +0.098 | acc gain over source(100) +0.77 pts | actions [6, 2, 5, 5, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.097 | acc gain over source(100) +0.85 pts | actions [10, 1, 4, 4, 6] | 69s
+ep   250 | eps 0.85 | return(100) +0.071 | acc gain over source(100) +0.97 pts | actions [6, 2, 3, 7, 7] | 87s
+ep   300 | eps 0.82 | return(100) +0.045 | acc gain over source(100) +0.62 pts | actions [7, 3, 5, 4, 6] | 104s
+ep   350 | eps 0.79 | return(100) +0.034 | acc gain over source(100) +0.56 pts | actions [6, 3, 4, 5, 7] | 122s
+ep   400 | eps 0.76 | return(100) +0.063 | acc gain over source(100) +0.63 pts | actions [4, 2, 2, 8, 9] | 139s
+ep   450 | eps 0.73 | return(100) +0.079 | acc gain over source(100) +0.66 pts | actions [9, 6, 1, 5, 4] | 157s
+ep   500 | eps 0.70 | return(100) +0.107 | acc gain over source(100) +0.88 pts | actions [8, 5, 3, 4, 5] | 174s
+ep   550 | eps 0.67 | return(100) +0.095 | acc gain over source(100) +0.89 pts | actions [7, 7, 2, 3, 6] | 192s
+ep   600 | eps 0.64 | return(100) +0.054 | acc gain over source(100) +0.68 pts | actions [9, 6, 2, 4, 4] | 209s
+ep   650 | eps 0.61 | return(100) +0.082 | acc gain over source(100) +0.70 pts | actions [5, 2, 7, 3, 8] | 227s
+ep   700 | eps 0.58 | return(100) +0.098 | acc gain over source(100) +0.60 pts | actions [6, 3, 1, 8, 7] | 245s
+ep   750 | eps 0.55 | return(100) +0.079 | acc gain over source(100) +0.38 pts | actions [10, 7, 1, 4, 3] | 263s
+ep   800 | eps 0.53 | return(100) +0.091 | acc gain over source(100) +0.72 pts | actions [8, 3, 4, 5, 5] | 280s
+ep   850 | eps 0.50 | return(100) +0.116 | acc gain over source(100) +0.92 pts | actions [4, 3, 3, 6, 9] | 298s
+ep   900 | eps 0.47 | return(100) +0.164 | acc gain over source(100) +0.85 pts | actions [6, 4, 4, 4, 7] | 316s
+ep   950 | eps 0.44 | return(100) +0.203 | acc gain over source(100) +1.11 pts | actions [7, 4, 5, 3, 6] | 333s
+ep  1000 | eps 0.41 | return(100) +0.187 | acc gain over source(100) +1.28 pts | actions [5, 6, 3, 3, 8] | 351s
+ep  1050 | eps 0.38 | return(100) +0.166 | acc gain over source(100) +1.20 pts | actions [7, 6, 3, 3, 6] | 369s
+ep  1100 | eps 0.35 | return(100) +0.220 | acc gain over source(100) +1.50 pts | actions [8, 6, 2, 4, 5] | 386s
+ep  1150 | eps 0.32 | return(100) +0.185 | acc gain over source(100) +1.45 pts | actions [9, 3, 5, 4, 4] | 404s
+ep  1200 | eps 0.29 | return(100) +0.147 | acc gain over source(100) +1.01 pts | actions [8, 5, 1, 6, 5] | 421s
+ep  1250 | eps 0.26 | return(100) +0.178 | acc gain over source(100) +0.71 pts | actions [7, 4, 5, 3, 6] | 439s
+ep  1300 | eps 0.23 | return(100) +0.167 | acc gain over source(100) +0.81 pts | actions [9, 4, 3, 3, 6] | 457s
+ep  1350 | eps 0.20 | return(100) +0.207 | acc gain over source(100) +1.00 pts | actions [6, 5, 5, 2, 7] | 474s
+ep  1400 | eps 0.17 | return(100) +0.208 | acc gain over source(100) +0.97 pts | actions [7, 6, 3, 3, 6] | 492s
+ep  1450 | eps 0.14 | return(100) +0.238 | acc gain over source(100) +1.42 pts | actions [6, 5, 4, 3, 7] | 510s
+ep  1500 | eps 0.11 | return(100) +0.250 | acc gain over source(100) +1.43 pts | actions [9, 2, 5, 4, 5] | 527s
+ep  1550 | eps 0.08 | return(100) +0.262 | acc gain over source(100) +1.38 pts | actions [10, 4, 5, 3, 3] | 545s
+ep  1600 | eps 0.05 | return(100) +0.310 | acc gain over source(100) +1.41 pts | actions [5, 5, 2, 5, 8] | 562s
+ep  1650 | eps 0.05 | return(100) +0.257 | acc gain over source(100) +1.09 pts | actions [4, 5, 4, 3, 9] | 580s
+ep  1700 | eps 0.05 | return(100) +0.200 | acc gain over source(100) +0.97 pts | actions [7, 4, 5, 3, 6] | 598s
+ep  1750 | eps 0.05 | return(100) +0.289 | acc gain over source(100) +1.52 pts | actions [8, 2, 3, 7, 5] | 615s
+ep  1800 | eps 0.05 | return(100) +0.352 | acc gain over source(100) +1.81 pts | actions [2, 2, 3, 7, 11] | 633s
+ep  1850 | eps 0.05 | return(100) +0.331 | acc gain over source(100) +1.83 pts | actions [5, 6, 3, 3, 8] | 650s
+ep  1900 | eps 0.05 | return(100) +0.280 | acc gain over source(100) +1.56 pts | actions [7, 4, 2, 2, 10] | 668s
+ep  1950 | eps 0.05 | return(100) +0.228 | acc gain over source(100) +1.03 pts | actions [8, 3, 2, 0, 12] | 686s
+ep  2000 | eps 0.05 | return(100) +0.280 | acc gain over source(100) +1.25 pts | actions [10, 8, 2, 2, 3] | 703s
+ep  2050 | eps 0.05 | return(100) +0.273 | acc gain over source(100) +1.15 pts | actions [9, 4, 0, 5, 7] | 721s
+ep  2100 | eps 0.05 | return(100) +0.188 | acc gain over source(100) +0.85 pts | actions [8, 3, 0, 4, 10] | 738s
+ep  2150 | eps 0.05 | return(100) +0.221 | acc gain over source(100) +1.21 pts | actions [9, 2, 4, 6, 4] | 756s
+ep  2200 | eps 0.05 | return(100) +0.260 | acc gain over source(100) +1.29 pts | actions [6, 3, 2, 7, 7] | 773s
+ep  2250 | eps 0.05 | return(100) +0.314 | acc gain over source(100) +1.54 pts | actions [6, 2, 2, 7, 8] | 791s
+ep  2300 | eps 0.05 | return(100) +0.334 | acc gain over source(100) +1.68 pts | actions [15, 6, 0, 2, 2] | 809s
+ep  2350 | eps 0.05 | return(100) +0.286 | acc gain over source(100) +1.54 pts | actions [5, 1, 1, 4, 14] | 826s
+ep  2400 | eps 0.05 | return(100) +0.309 | acc gain over source(100) +1.65 pts | actions [7, 1, 2, 2, 13] | 844s
+ep  2450 | eps 0.05 | return(100) +0.314 | acc gain over source(100) +1.46 pts | actions [9, 3, 4, 5, 4] | 861s
+ep  2500 | eps 0.05 | return(100) +0.301 | acc gain over source(100) +1.22 pts | actions [3, 1, 0, 6, 15] | 879s
+ep  2550 | eps 0.05 | return(100) +0.319 | acc gain over source(100) +1.19 pts | actions [3, 7, 3, 2, 10] | 896s
+ep  2600 | eps 0.05 | return(100) +0.305 | acc gain over source(100) +1.23 pts | actions [9, 1, 0, 5, 10] | 913s
+ep  2650 | eps 0.05 | return(100) +0.219 | acc gain over source(100) +1.11 pts | actions [10, 0, 3, 6, 6] | 931s
+ep  2700 | eps 0.05 | return(100) +0.258 | acc gain over source(100) +1.37 pts | actions [14, 2, 3, 1, 5] | 948s
+ep  2750 | eps 0.05 | return(100) +0.315 | acc gain over source(100) +1.56 pts | actions [12, 3, 4, 4, 2] | 966s
+ep  2800 | eps 0.05 | return(100) +0.315 | acc gain over source(100) +1.51 pts | actions [6, 5, 3, 4, 7] | 983s
+ep  2850 | eps 0.05 | return(100) +0.338 | acc gain over source(100) +1.69 pts | actions [10, 4, 2, 2, 7] | 1001s
+ep  2900 | eps 0.05 | return(100) +0.286 | acc gain over source(100) +1.45 pts | actions [10, 6, 3, 3, 3] | 1018s
+ep  2950 | eps 0.05 | return(100) +0.231 | acc gain over source(100) +0.95 pts | actions [8, 2, 4, 5, 6] | 1035s
+ep  3000 | eps 0.05 | return(100) +0.294 | acc gain over source(100) +1.31 pts | actions [15, 5, 0, 2, 3] | 1053s
+saved agents/bandit_ckpt2024_lam0.01_prob_s0.pt and results/bandit_ckpt2024_lam0.01_prob_s0_log.csv
+held-out videos: 114 | checkpoint 2024 | T=25 | budget=12
+  done: Skip (source) (99s)
+  done: Audio-BN (K) (200s)
+  done: Joint-BN (K) (301s)
+  done: Joint-BN (no budget) (404s)
+  done: Random (504s)
+  done: Oracle: reset on change (K) (605s)
+  done: bandit_lam0.01_prob_s0 (706s)
+  done: dqn_lam0.01_prob_s0 (806s)
+
+policy                                  acc %   gain  +-95%  return upd/ep |   clean   audio  visual    both | action counts ['Skip', 'Audio-BN', 'Visual-BN', 'Joint-BN', 'Reset']
+Skip (source)                           79.29  +0.00   0.00  +0.000    0.0 |   +0.00   +0.00   +0.00   +0.00 | [7500, 0, 0, 0, 0]
+Audio-BN (K)                            80.32  +1.03   0.32  +0.138   12.0 |   -1.68   +0.82   +1.40   +3.33 | [3900, 3600, 0, 0, 0]
+Joint-BN (K)                            79.78  +0.49   0.41  +0.002   12.0 |   -3.13   -1.01   +1.23   +4.43 | [3900, 0, 0, 3600, 0]
+Joint-BN (no budget)                    81.50  +2.22   0.43  +0.304   25.0 |   -2.38   +1.56   +2.34   +6.80 | [0, 0, 0, 7500, 0]
+Random                                  80.15  +0.86   0.23  +0.097   11.9 |   -1.11   +0.74   +0.98   +2.63 | [2014, 1188, 1236, 1149, 1913]
+Oracle: reset on change (K)             81.22  +1.93   0.32  +0.365   11.7 |   -0.29   +1.16   +1.62   +4.87 | [3307, 1189, 0, 2329, 675]
+bandit_lam0.01_prob_s0                  80.84  +1.55   0.29  +0.303    8.5 |   -0.40   +0.84   +1.28   +4.18 | [1165, 1005, 597, 947, 3786]
+dqn_lam0.01_prob_s0                     80.98  +1.69   0.32  +0.322   10.1 |   -0.97   +1.16   +1.64   +4.58 | [2236, 878, 481, 1661, 2244]
+
+per-episode results saved to results/eval_ckpt2024.csv
+gain and regime columns: accuracy gain over the source model, in points.
+Oracle uses the hidden regime: a reference, not a fair competitor.
+================ checkpoint 2025 ================
+dqn_ckpt2025_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.9, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.053 | acc gain over source(100) +0.56 pts | actions [5, 2, 7, 3, 8] | 17s
+ep   100 | eps 0.94 | return(100) +0.087 | acc gain over source(100) +0.79 pts | actions [8, 9, 1, 2, 5] | 35s
+ep   150 | eps 0.91 | return(100) +0.099 | acc gain over source(100) +0.70 pts | actions [6, 2, 4, 6, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.101 | acc gain over source(100) +0.83 pts | actions [8, 2, 5, 4, 6] | 70s
+ep   250 | eps 0.85 | return(100) +0.108 | acc gain over source(100) +1.14 pts | actions [7, 1, 4, 7, 6] | 87s
+ep   300 | eps 0.82 | return(100) +0.051 | acc gain over source(100) +0.87 pts | actions [7, 3, 5, 4, 6] | 105s
+ep   350 | eps 0.79 | return(100) +0.023 | acc gain over source(100) +0.80 pts | actions [5, 2, 2, 8, 8] | 122s
+ep   400 | eps 0.76 | return(100) +0.059 | acc gain over source(100) +0.82 pts | actions [6, 3, 4, 5, 7] | 140s
+ep   450 | eps 0.73 | return(100) +0.072 | acc gain over source(100) +0.74 pts | actions [9, 5, 2, 5, 4] | 157s
+ep   500 | eps 0.70 | return(100) +0.124 | acc gain over source(100) +0.91 pts | actions [7, 1, 5, 6, 6] | 175s
+ep   550 | eps 0.67 | return(100) +0.120 | acc gain over source(100) +0.99 pts | actions [7, 6, 2, 4, 6] | 192s
+ep   600 | eps 0.64 | return(100) +0.029 | acc gain over source(100) +0.76 pts | actions [10, 4, 2, 6, 3] | 210s
+ep   650 | eps 0.61 | return(100) +0.106 | acc gain over source(100) +1.00 pts | actions [3, 3, 6, 3, 10] | 227s
+ep   700 | eps 0.58 | return(100) +0.138 | acc gain over source(100) +1.03 pts | actions [4, 5, 0, 7, 9] | 245s
+ep   750 | eps 0.55 | return(100) +0.087 | acc gain over source(100) +0.55 pts | actions [7, 7, 1, 4, 6] | 262s
+ep   800 | eps 0.53 | return(100) +0.119 | acc gain over source(100) +0.59 pts | actions [8, 4, 2, 6, 5] | 280s
+ep   850 | eps 0.50 | return(100) +0.144 | acc gain over source(100) +1.16 pts | actions [7, 2, 1, 8, 7] | 297s
+ep   900 | eps 0.47 | return(100) +0.215 | acc gain over source(100) +1.65 pts | actions [7, 2, 2, 8, 6] | 315s
+ep   950 | eps 0.44 | return(100) +0.222 | acc gain over source(100) +1.46 pts | actions [6, 4, 5, 3, 7] | 332s
+ep  1000 | eps 0.41 | return(100) +0.179 | acc gain over source(100) +1.17 pts | actions [8, 3, 4, 5, 5] | 350s
+ep  1050 | eps 0.38 | return(100) +0.158 | acc gain over source(100) +0.99 pts | actions [6, 3, 1, 8, 7] | 367s
+ep  1100 | eps 0.35 | return(100) +0.192 | acc gain over source(100) +1.25 pts | actions [12, 4, 3, 5, 1] | 385s
+ep  1150 | eps 0.32 | return(100) +0.156 | acc gain over source(100) +1.02 pts | actions [9, 1, 7, 4, 4] | 402s
+ep  1200 | eps 0.29 | return(100) +0.148 | acc gain over source(100) +0.99 pts | actions [9, 7, 0, 5, 4] | 420s
+ep  1250 | eps 0.26 | return(100) +0.187 | acc gain over source(100) +1.29 pts | actions [8, 4, 1, 7, 5] | 437s
+ep  1300 | eps 0.23 | return(100) +0.171 | acc gain over source(100) +0.97 pts | actions [13, 3, 2, 5, 2] | 455s
+ep  1350 | eps 0.20 | return(100) +0.235 | acc gain over source(100) +1.51 pts | actions [8, 1, 7, 2, 7] | 472s
+ep  1400 | eps 0.17 | return(100) +0.215 | acc gain over source(100) +1.37 pts | actions [7, 4, 5, 2, 7] | 490s
+ep  1450 | eps 0.14 | return(100) +0.208 | acc gain over source(100) +1.12 pts | actions [9, 2, 2, 6, 6] | 507s
+ep  1500 | eps 0.11 | return(100) +0.235 | acc gain over source(100) +1.42 pts | actions [7, 3, 4, 2, 9] | 525s
+ep  1550 | eps 0.08 | return(100) +0.206 | acc gain over source(100) +1.24 pts | actions [7, 3, 2, 7, 6] | 542s
+ep  1600 | eps 0.05 | return(100) +0.235 | acc gain over source(100) +1.26 pts | actions [12, 3, 3, 4, 3] | 560s
+ep  1650 | eps 0.05 | return(100) +0.198 | acc gain over source(100) +1.17 pts | actions [12, 1, 5, 5, 2] | 577s
+ep  1700 | eps 0.05 | return(100) +0.140 | acc gain over source(100) +1.03 pts | actions [5, 3, 3, 6, 8] | 594s
+ep  1750 | eps 0.05 | return(100) +0.243 | acc gain over source(100) +1.29 pts | actions [10, 3, 1, 7, 4] | 612s
+ep  1800 | eps 0.05 | return(100) +0.312 | acc gain over source(100) +1.60 pts | actions [9, 3, 1, 4, 8] | 629s
+ep  1850 | eps 0.05 | return(100) +0.278 | acc gain over source(100) +1.78 pts | actions [7, 3, 3, 6, 6] | 647s
+ep  1900 | eps 0.05 | return(100) +0.180 | acc gain over source(100) +1.35 pts | actions [12, 5, 3, 2, 3] | 664s
+ep  1950 | eps 0.05 | return(100) +0.155 | acc gain over source(100) +1.27 pts | actions [14, 3, 1, 4, 3] | 682s
+ep  2000 | eps 0.05 | return(100) +0.195 | acc gain over source(100) +1.21 pts | actions [7, 4, 1, 5, 8] | 699s
+ep  2050 | eps 0.05 | return(100) +0.158 | acc gain over source(100) +0.79 pts | actions [12, 5, 4, 1, 3] | 717s
+ep  2100 | eps 0.05 | return(100) +0.151 | acc gain over source(100) +1.00 pts | actions [16, 0, 3, 2, 4] | 734s
+ep  2150 | eps 0.05 | return(100) +0.203 | acc gain over source(100) +1.31 pts | actions [5, 5, 3, 4, 8] | 752s
+ep  2200 | eps 0.05 | return(100) +0.246 | acc gain over source(100) +1.51 pts | actions [9, 1, 5, 3, 7] | 769s
+ep  2250 | eps 0.05 | return(100) +0.215 | acc gain over source(100) +1.29 pts | actions [8, 6, 0, 3, 8] | 787s
+ep  2300 | eps 0.05 | return(100) +0.243 | acc gain over source(100) +1.55 pts | actions [12, 3, 4, 2, 4] | 804s
+ep  2350 | eps 0.05 | return(100) +0.322 | acc gain over source(100) +1.92 pts | actions [8, 1, 3, 5, 8] | 822s
+ep  2400 | eps 0.05 | return(100) +0.315 | acc gain over source(100) +1.61 pts | actions [12, 0, 2, 6, 5] | 839s
+ep  2450 | eps 0.05 | return(100) +0.258 | acc gain over source(100) +1.33 pts | actions [7, 1, 5, 5, 7] | 857s
+ep  2500 | eps 0.05 | return(100) +0.266 | acc gain over source(100) +1.30 pts | actions [10, 2, 1, 3, 9] | 874s
+ep  2550 | eps 0.05 | return(100) +0.276 | acc gain over source(100) +1.51 pts | actions [6, 7, 2, 3, 7] | 891s
+ep  2600 | eps 0.05 | return(100) +0.221 | acc gain over source(100) +1.42 pts | actions [12, 1, 3, 4, 5] | 909s
+ep  2650 | eps 0.05 | return(100) +0.160 | acc gain over source(100) +1.20 pts | actions [12, 3, 4, 2, 4] | 926s
+ep  2700 | eps 0.05 | return(100) +0.175 | acc gain over source(100) +1.29 pts | actions [6, 3, 3, 3, 10] | 944s
+ep  2750 | eps 0.05 | return(100) +0.247 | acc gain over source(100) +1.53 pts | actions [13, 3, 0, 5, 4] | 961s
+ep  2800 | eps 0.05 | return(100) +0.247 | acc gain over source(100) +1.35 pts | actions [10, 5, 1, 6, 3] | 979s
+ep  2850 | eps 0.05 | return(100) +0.274 | acc gain over source(100) +1.28 pts | actions [9, 5, 1, 6, 4] | 996s
+ep  2900 | eps 0.05 | return(100) +0.267 | acc gain over source(100) +1.34 pts | actions [8, 2, 2, 8, 5] | 1014s
+ep  2950 | eps 0.05 | return(100) +0.225 | acc gain over source(100) +1.13 pts | actions [8, 7, 2, 2, 6] | 1031s
+ep  3000 | eps 0.05 | return(100) +0.211 | acc gain over source(100) +1.29 pts | actions [12, 1, 2, 2, 8] | 1049s
+saved agents/dqn_ckpt2025_lam0.01_prob_s0.pt and results/dqn_ckpt2025_lam0.01_prob_s0_log.csv
+bandit_ckpt2025_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.0, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.056 | acc gain over source(100) +0.58 pts | actions [6, 2, 6, 4, 7] | 17s
+ep   100 | eps 0.94 | return(100) +0.080 | acc gain over source(100) +0.75 pts | actions [7, 9, 3, 0, 6] | 35s
+ep   150 | eps 0.91 | return(100) +0.096 | acc gain over source(100) +0.72 pts | actions [6, 3, 4, 5, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.099 | acc gain over source(100) +0.86 pts | actions [8, 1, 6, 4, 6] | 70s
+ep   250 | eps 0.85 | return(100) +0.101 | acc gain over source(100) +1.15 pts | actions [6, 1, 5, 6, 7] | 87s
+ep   300 | eps 0.82 | return(100) +0.063 | acc gain over source(100) +0.97 pts | actions [8, 2, 5, 5, 5] | 105s
+ep   350 | eps 0.79 | return(100) +0.052 | acc gain over source(100) +0.99 pts | actions [5, 3, 3, 6, 8] | 122s
+ep   400 | eps 0.76 | return(100) +0.068 | acc gain over source(100) +0.88 pts | actions [6, 3, 3, 6, 7] | 139s
+ep   450 | eps 0.73 | return(100) +0.064 | acc gain over source(100) +0.69 pts | actions [9, 5, 3, 4, 4] | 157s
+ep   500 | eps 0.70 | return(100) +0.136 | acc gain over source(100) +1.03 pts | actions [8, 2, 3, 7, 5] | 174s
+ep   550 | eps 0.67 | return(100) +0.147 | acc gain over source(100) +1.03 pts | actions [6, 8, 1, 3, 7] | 192s
+ep   600 | eps 0.64 | return(100) +0.067 | acc gain over source(100) +0.66 pts | actions [8, 6, 1, 5, 5] | 209s
+ep   650 | eps 0.61 | return(100) +0.135 | acc gain over source(100) +1.03 pts | actions [4, 3, 7, 2, 9] | 227s
+ep   700 | eps 0.58 | return(100) +0.156 | acc gain over source(100) +1.03 pts | actions [4, 4, 2, 6, 9] | 244s
+ep   750 | eps 0.55 | return(100) +0.111 | acc gain over source(100) +0.71 pts | actions [7, 3, 6, 3, 6] | 262s
+ep   800 | eps 0.53 | return(100) +0.140 | acc gain over source(100) +0.99 pts | actions [5, 7, 2, 3, 8] | 279s
+ep   850 | eps 0.50 | return(100) +0.139 | acc gain over source(100) +1.29 pts | actions [7, 5, 3, 4, 6] | 297s
+ep   900 | eps 0.47 | return(100) +0.193 | acc gain over source(100) +1.59 pts | actions [6, 6, 4, 2, 7] | 314s
+ep   950 | eps 0.44 | return(100) +0.221 | acc gain over source(100) +1.59 pts | actions [8, 3, 4, 5, 5] | 332s
+ep  1000 | eps 0.41 | return(100) +0.199 | acc gain over source(100) +1.37 pts | actions [6, 5, 6, 1, 7] | 349s
+ep  1050 | eps 0.38 | return(100) +0.157 | acc gain over source(100) +1.02 pts | actions [8, 6, 2, 4, 5] | 367s
+ep  1100 | eps 0.35 | return(100) +0.190 | acc gain over source(100) +1.22 pts | actions [9, 5, 2, 5, 4] | 384s
+ep  1150 | eps 0.32 | return(100) +0.170 | acc gain over source(100) +1.11 pts | actions [7, 5, 6, 1, 6] | 402s
+ep  1200 | eps 0.29 | return(100) +0.140 | acc gain over source(100) +1.00 pts | actions [6, 3, 3, 6, 7] | 419s
+ep  1250 | eps 0.26 | return(100) +0.202 | acc gain over source(100) +1.26 pts | actions [8, 5, 3, 4, 5] | 437s
+ep  1300 | eps 0.23 | return(100) +0.228 | acc gain over source(100) +1.29 pts | actions [10, 2, 4, 5, 4] | 454s
+ep  1350 | eps 0.20 | return(100) +0.279 | acc gain over source(100) +1.71 pts | actions [10, 5, 3, 4, 3] | 472s
+ep  1400 | eps 0.17 | return(100) +0.237 | acc gain over source(100) +1.32 pts | actions [6, 6, 3, 3, 7] | 489s
+ep  1450 | eps 0.14 | return(100) +0.233 | acc gain over source(100) +1.26 pts | actions [7, 2, 1, 2, 13] | 507s
+ep  1500 | eps 0.11 | return(100) +0.251 | acc gain over source(100) +1.59 pts | actions [7, 3, 2, 1, 12] | 524s
+ep  1550 | eps 0.08 | return(100) +0.244 | acc gain over source(100) +1.45 pts | actions [5, 2, 4, 6, 8] | 542s
+ep  1600 | eps 0.05 | return(100) +0.287 | acc gain over source(100) +1.53 pts | actions [4, 3, 2, 7, 9] | 559s
+ep  1650 | eps 0.05 | return(100) +0.231 | acc gain over source(100) +1.27 pts | actions [7, 4, 1, 7, 6] | 576s
+ep  1700 | eps 0.05 | return(100) +0.215 | acc gain over source(100) +0.97 pts | actions [5, 2, 3, 7, 8] | 594s
+ep  1750 | eps 0.05 | return(100) +0.326 | acc gain over source(100) +1.57 pts | actions [6, 5, 2, 5, 7] | 611s
+ep  1800 | eps 0.05 | return(100) +0.379 | acc gain over source(100) +2.04 pts | actions [7, 6, 1, 5, 6] | 629s
+ep  1850 | eps 0.05 | return(100) +0.320 | acc gain over source(100) +1.89 pts | actions [3, 5, 2, 1, 14] | 646s
+ep  1900 | eps 0.05 | return(100) +0.251 | acc gain over source(100) +1.63 pts | actions [6, 3, 2, 4, 10] | 664s
+ep  1950 | eps 0.05 | return(100) +0.291 | acc gain over source(100) +1.62 pts | actions [11, 0, 0, 0, 14] | 681s
+ep  2000 | eps 0.05 | return(100) +0.299 | acc gain over source(100) +1.61 pts | actions [9, 2, 1, 9, 4] | 699s
+ep  2050 | eps 0.05 | return(100) +0.223 | acc gain over source(100) +1.33 pts | actions [6, 3, 5, 4, 7] | 716s
+ep  2100 | eps 0.05 | return(100) +0.195 | acc gain over source(100) +1.15 pts | actions [19, 0, 0, 1, 5] | 733s
+ep  2150 | eps 0.05 | return(100) +0.231 | acc gain over source(100) +1.00 pts | actions [6, 4, 5, 3, 7] | 751s
+ep  2200 | eps 0.05 | return(100) +0.288 | acc gain over source(100) +1.40 pts | actions [8, 1, 5, 6, 5] | 768s
+ep  2250 | eps 0.05 | return(100) +0.286 | acc gain over source(100) +1.57 pts | actions [11, 5, 2, 5, 2] | 786s
+ep  2300 | eps 0.05 | return(100) +0.283 | acc gain over source(100) +1.46 pts | actions [14, 3, 1, 3, 4] | 803s
+ep  2350 | eps 0.05 | return(100) +0.323 | acc gain over source(100) +1.76 pts | actions [13, 2, 1, 3, 6] | 821s
+ep  2400 | eps 0.05 | return(100) +0.336 | acc gain over source(100) +1.60 pts | actions [11, 0, 0, 0, 14] | 838s
+ep  2450 | eps 0.05 | return(100) +0.305 | acc gain over source(100) +1.15 pts | actions [5, 1, 4, 3, 12] | 855s
+ep  2500 | eps 0.05 | return(100) +0.317 | acc gain over source(100) +1.43 pts | actions [7, 3, 3, 4, 8] | 873s
+ep  2550 | eps 0.05 | return(100) +0.347 | acc gain over source(100) +1.74 pts | actions [11, 1, 1, 1, 11] | 890s
+ep  2600 | eps 0.05 | return(100) +0.284 | acc gain over source(100) +1.56 pts | actions [13, 1, 2, 3, 6] | 908s
+ep  2650 | eps 0.05 | return(100) +0.232 | acc gain over source(100) +1.36 pts | actions [4, 4, 4, 3, 10] | 925s
+ep  2700 | eps 0.05 | return(100) +0.234 | acc gain over source(100) +1.27 pts | actions [7, 2, 0, 6, 10] | 942s
+ep  2750 | eps 0.05 | return(100) +0.254 | acc gain over source(100) +1.31 pts | actions [4, 2, 3, 2, 14] | 960s
+ep  2800 | eps 0.05 | return(100) +0.258 | acc gain over source(100) +1.20 pts | actions [6, 5, 3, 4, 7] | 977s
+ep  2850 | eps 0.05 | return(100) +0.269 | acc gain over source(100) +1.35 pts | actions [11, 4, 1, 6, 3] | 995s
+ep  2900 | eps 0.05 | return(100) +0.270 | acc gain over source(100) +1.50 pts | actions [5, 3, 3, 6, 8] | 1012s
+ep  2950 | eps 0.05 | return(100) +0.239 | acc gain over source(100) +1.36 pts | actions [4, 5, 2, 3, 11] | 1029s
+ep  3000 | eps 0.05 | return(100) +0.251 | acc gain over source(100) +1.42 pts | actions [15, 3, 0, 4, 3] | 1047s
+saved agents/bandit_ckpt2025_lam0.01_prob_s0.pt and results/bandit_ckpt2025_lam0.01_prob_s0_log.csv
+held-out videos: 114 | checkpoint 2025 | T=25 | budget=12
+  done: Skip (source) (99s)
+  done: Audio-BN (K) (200s)
+  done: Joint-BN (K) (301s)
+  done: Joint-BN (no budget) (404s)
+  done: Random (504s)
+  done: Oracle: reset on change (K) (605s)
+  done: bandit_lam0.01_prob_s0 (705s)
+  done: dqn_lam0.01_prob_s0 (806s)
+
+policy                                  acc %   gain  +-95%  return upd/ep |   clean   audio  visual    both | action counts ['Skip', 'Audio-BN', 'Visual-BN', 'Joint-BN', 'Reset']
+Skip (source)                           76.50  +0.00   0.00  +0.000    0.0 |   +0.00   +0.00   +0.00   +0.00 | [7500, 0, 0, 0, 0]
+Audio-BN (K)                            79.24  +2.74   0.36  +0.565   12.0 |   +2.73   +2.43   +0.98   +4.54 | [3900, 3600, 0, 0, 0]
+Joint-BN (K)                            78.72  +2.23   0.44  +0.437   12.0 |   +1.58   +0.42   +1.30   +5.23 | [3900, 0, 0, 3600, 0]
+Joint-BN (no budget)                    80.34  +3.84   0.48  +0.711   25.0 |   +1.98   +2.59   +2.13   +8.11 | [0, 0, 0, 7500, 0]
+Random                                  78.17  +1.67   0.26  +0.298   11.9 |   +1.27   +1.20   +0.98   +3.05 | [2014, 1188, 1236, 1149, 1913]
+Oracle: reset on change (K)             79.09  +2.59   0.38  +0.530   11.7 |   +0.14   +2.33   +1.39   +6.04 | [3307, 1189, 0, 2329, 675]
+bandit_lam0.01_prob_s0                  78.67  +2.17   0.34  +0.478    6.4 |   +0.16   +1.54   +1.05   +5.49 | [5133, 645, 388, 888, 446]
+dqn_lam0.01_prob_s0                     79.02  +2.52   0.35  +0.552    7.8 |   +0.87   +2.00   +1.05   +5.73 | [3993, 842, 517, 986, 1162]
+
+per-episode results saved to results/eval_ckpt2025.csv
+gain and regime columns: accuracy gain over the source model, in points.
+Oracle uses the hidden regime: a reference, not a fair competitor.
+================ checkpoint 3407 ================
+dqn_ckpt3407_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.9, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.058 | acc gain over source(100) +1.02 pts | actions [5, 2, 7, 3, 8] | 17s
+ep   100 | eps 0.94 | return(100) +0.081 | acc gain over source(100) +0.99 pts | actions [8, 8, 2, 2, 5] | 35s
+ep   150 | eps 0.91 | return(100) +0.105 | acc gain over source(100) +1.02 pts | actions [6, 3, 4, 5, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.098 | acc gain over source(100) +1.03 pts | actions [8, 2, 5, 3, 7] | 70s
+ep   250 | eps 0.85 | return(100) +0.058 | acc gain over source(100) +0.81 pts | actions [8, 1, 4, 7, 5] | 87s
+ep   300 | eps 0.82 | return(100) +0.023 | acc gain over source(100) +0.56 pts | actions [8, 3, 5, 4, 5] | 105s
+ep   350 | eps 0.79 | return(100) +0.034 | acc gain over source(100) +0.73 pts | actions [6, 2, 2, 8, 7] | 122s
+ep   400 | eps 0.76 | return(100) +0.063 | acc gain over source(100) +0.97 pts | actions [4, 4, 3, 5, 9] | 140s
+ep   450 | eps 0.73 | return(100) +0.066 | acc gain over source(100) +0.77 pts | actions [7, 3, 3, 6, 6] | 157s
+ep   500 | eps 0.70 | return(100) +0.092 | acc gain over source(100) +0.80 pts | actions [8, 1, 5, 6, 5] | 175s
+ep   550 | eps 0.67 | return(100) +0.061 | acc gain over source(100) +0.46 pts | actions [6, 6, 2, 4, 7] | 192s
+ep   600 | eps 0.64 | return(100) +0.028 | acc gain over source(100) +0.37 pts | actions [9, 5, 2, 5, 4] | 210s
+ep   650 | eps 0.61 | return(100) +0.141 | acc gain over source(100) +1.12 pts | actions [5, 3, 4, 5, 8] | 227s
+ep   700 | eps 0.58 | return(100) +0.158 | acc gain over source(100) +1.22 pts | actions [8, 4, 0, 8, 5] | 245s
+ep   750 | eps 0.55 | return(100) +0.082 | acc gain over source(100) +0.75 pts | actions [8, 6, 2, 4, 5] | 262s
+ep   800 | eps 0.53 | return(100) +0.065 | acc gain over source(100) +0.62 pts | actions [8, 5, 3, 4, 5] | 280s
+ep   850 | eps 0.50 | return(100) +0.090 | acc gain over source(100) +0.85 pts | actions [5, 2, 3, 7, 8] | 298s
+ep   900 | eps 0.47 | return(100) +0.152 | acc gain over source(100) +0.99 pts | actions [7, 6, 5, 1, 6] | 315s
+ep   950 | eps 0.44 | return(100) +0.159 | acc gain over source(100) +0.89 pts | actions [4, 4, 3, 5, 9] | 333s
+ep  1000 | eps 0.41 | return(100) +0.113 | acc gain over source(100) +0.73 pts | actions [8, 7, 2, 3, 5] | 350s
+ep  1050 | eps 0.38 | return(100) +0.126 | acc gain over source(100) +0.89 pts | actions [7, 6, 1, 5, 6] | 368s
+ep  1100 | eps 0.35 | return(100) +0.206 | acc gain over source(100) +1.40 pts | actions [10, 3, 5, 4, 3] | 385s
+ep  1150 | eps 0.32 | return(100) +0.172 | acc gain over source(100) +1.13 pts | actions [11, 5, 4, 3, 2] | 403s
+ep  1200 | eps 0.29 | return(100) +0.161 | acc gain over source(100) +0.92 pts | actions [8, 4, 3, 5, 5] | 420s
+ep  1250 | eps 0.26 | return(100) +0.202 | acc gain over source(100) +1.12 pts | actions [9, 4, 1, 7, 4] | 438s
+ep  1300 | eps 0.23 | return(100) +0.191 | acc gain over source(100) +1.06 pts | actions [11, 4, 4, 4, 2] | 455s
+ep  1350 | eps 0.20 | return(100) +0.242 | acc gain over source(100) +1.47 pts | actions [8, 2, 4, 6, 5] | 473s
+ep  1400 | eps 0.17 | return(100) +0.231 | acc gain over source(100) +1.19 pts | actions [6, 4, 5, 3, 7] | 490s
+ep  1450 | eps 0.14 | return(100) +0.261 | acc gain over source(100) +1.37 pts | actions [4, 5, 2, 5, 9] | 508s
+ep  1500 | eps 0.11 | return(100) +0.280 | acc gain over source(100) +1.78 pts | actions [14, 4, 3, 1, 3] | 526s
+ep  1550 | eps 0.08 | return(100) +0.237 | acc gain over source(100) +1.58 pts | actions [8, 2, 6, 4, 5] | 543s
+ep  1600 | eps 0.05 | return(100) +0.286 | acc gain over source(100) +1.72 pts | actions [10, 3, 4, 5, 3] | 561s
+ep  1650 | eps 0.05 | return(100) +0.209 | acc gain over source(100) +1.19 pts | actions [5, 3, 5, 4, 8] | 578s
+ep  1700 | eps 0.05 | return(100) +0.155 | acc gain over source(100) +0.88 pts | actions [7, 2, 3, 7, 6] | 596s
+ep  1750 | eps 0.05 | return(100) +0.264 | acc gain over source(100) +1.32 pts | actions [12, 6, 4, 0, 3] | 613s
+ep  1800 | eps 0.05 | return(100) +0.324 | acc gain over source(100) +1.58 pts | actions [4, 3, 3, 6, 9] | 631s
+ep  1850 | eps 0.05 | return(100) +0.306 | acc gain over source(100) +1.48 pts | actions [9, 2, 5, 5, 4] | 648s
+ep  1900 | eps 0.05 | return(100) +0.282 | acc gain over source(100) +1.45 pts | actions [10, 2, 2, 8, 3] | 666s
+ep  1950 | eps 0.05 | return(100) +0.241 | acc gain over source(100) +1.44 pts | actions [9, 8, 1, 1, 6] | 683s
+ep  2000 | eps 0.05 | return(100) +0.216 | acc gain over source(100) +1.43 pts | actions [9, 7, 0, 3, 6] | 701s
+ep  2050 | eps 0.05 | return(100) +0.209 | acc gain over source(100) +1.18 pts | actions [12, 5, 3, 2, 3] | 718s
+ep  2100 | eps 0.05 | return(100) +0.152 | acc gain over source(100) +0.75 pts | actions [6, 6, 2, 4, 7] | 736s
+ep  2150 | eps 0.05 | return(100) +0.150 | acc gain over source(100) +0.92 pts | actions [6, 0, 5, 7, 7] | 753s
+ep  2200 | eps 0.05 | return(100) +0.228 | acc gain over source(100) +1.53 pts | actions [7, 3, 2, 5, 8] | 771s
+ep  2250 | eps 0.05 | return(100) +0.254 | acc gain over source(100) +1.63 pts | actions [6, 4, 4, 2, 9] | 788s
+ep  2300 | eps 0.05 | return(100) +0.269 | acc gain over source(100) +1.42 pts | actions [13, 2, 2, 5, 3] | 806s
+ep  2350 | eps 0.05 | return(100) +0.315 | acc gain over source(100) +1.52 pts | actions [10, 1, 3, 5, 6] | 823s
+ep  2400 | eps 0.05 | return(100) +0.347 | acc gain over source(100) +1.62 pts | actions [5, 8, 2, 1, 9] | 841s
+ep  2450 | eps 0.05 | return(100) +0.356 | acc gain over source(100) +1.86 pts | actions [7, 3, 5, 4, 6] | 859s
+ep  2500 | eps 0.05 | return(100) +0.309 | acc gain over source(100) +1.84 pts | actions [12, 2, 3, 5, 3] | 876s
+ep  2550 | eps 0.05 | return(100) +0.350 | acc gain over source(100) +1.66 pts | actions [11, 3, 3, 4, 4] | 894s
+ep  2600 | eps 0.05 | return(100) +0.324 | acc gain over source(100) +1.51 pts | actions [6, 3, 1, 7, 8] | 911s
+ep  2650 | eps 0.05 | return(100) +0.188 | acc gain over source(100) +1.10 pts | actions [9, 1, 5, 3, 7] | 929s
+ep  2700 | eps 0.05 | return(100) +0.243 | acc gain over source(100) +1.31 pts | actions [7, 4, 2, 5, 7] | 946s
+ep  2750 | eps 0.05 | return(100) +0.328 | acc gain over source(100) +1.47 pts | actions [8, 4, 0, 5, 8] | 964s
+ep  2800 | eps 0.05 | return(100) +0.314 | acc gain over source(100) +1.30 pts | actions [5, 4, 1, 7, 8] | 981s
+ep  2850 | eps 0.05 | return(100) +0.369 | acc gain over source(100) +1.74 pts | actions [6, 4, 2, 6, 7] | 999s
+ep  2900 | eps 0.05 | return(100) +0.341 | acc gain over source(100) +1.41 pts | actions [8, 5, 4, 3, 5] | 1016s
+ep  2950 | eps 0.05 | return(100) +0.198 | acc gain over source(100) +0.87 pts | actions [9, 3, 1, 8, 4] | 1034s
+ep  3000 | eps 0.05 | return(100) +0.247 | acc gain over source(100) +1.33 pts | actions [4, 4, 1, 6, 10] | 1051s
+saved agents/dqn_ckpt3407_lam0.01_prob_s0.pt and results/dqn_ckpt3407_lam0.01_prob_s0_log.csv
+bandit_ckpt3407_lam0.01_prob_s0: T=25, budget=12, lambda=0.01, reward=prob, gamma=0.0, episodes=3000
+ep    50 | eps 0.97 | return(100) +0.058 | acc gain over source(100) +1.02 pts | actions [5, 2, 7, 3, 8] | 17s
+ep   100 | eps 0.94 | return(100) +0.080 | acc gain over source(100) +0.99 pts | actions [8, 8, 3, 1, 5] | 35s
+ep   150 | eps 0.91 | return(100) +0.111 | acc gain over source(100) +1.04 pts | actions [6, 3, 4, 5, 7] | 52s
+ep   200 | eps 0.88 | return(100) +0.103 | acc gain over source(100) +1.00 pts | actions [8, 1, 6, 4, 6] | 70s
+ep   250 | eps 0.85 | return(100) +0.052 | acc gain over source(100) +0.70 pts | actions [7, 2, 4, 6, 6] | 87s
+ep   300 | eps 0.82 | return(100) +0.023 | acc gain over source(100) +0.42 pts | actions [7, 2, 6, 4, 6] | 105s
+ep   350 | eps 0.79 | return(100) +0.044 | acc gain over source(100) +0.71 pts | actions [6, 2, 3, 7, 7] | 122s
+ep   400 | eps 0.76 | return(100) +0.086 | acc gain over source(100) +1.14 pts | actions [6, 2, 5, 5, 7] | 140s
+ep   450 | eps 0.73 | return(100) +0.084 | acc gain over source(100) +0.66 pts | actions [9, 3, 2, 7, 4] | 157s
+ep   500 | eps 0.70 | return(100) +0.111 | acc gain over source(100) +0.65 pts | actions [8, 1, 4, 7, 5] | 175s
+ep   550 | eps 0.67 | return(100) +0.094 | acc gain over source(100) +0.68 pts | actions [6, 7, 1, 4, 7] | 192s
+ep   600 | eps 0.64 | return(100) +0.055 | acc gain over source(100) +0.78 pts | actions [9, 5, 2, 5, 4] | 210s
+ep   650 | eps 0.61 | return(100) +0.119 | acc gain over source(100) +1.24 pts | actions [6, 4, 5, 3, 7] | 227s
+ep   700 | eps 0.58 | return(100) +0.103 | acc gain over source(100) +1.03 pts | actions [5, 4, 3, 5, 8] | 245s
+ep   750 | eps 0.55 | return(100) +0.065 | acc gain over source(100) +0.83 pts | actions [6, 4, 2, 6, 7] | 262s
+ep   800 | eps 0.53 | return(100) +0.068 | acc gain over source(100) +0.73 pts | actions [9, 6, 3, 3, 4] | 280s
+ep   850 | eps 0.50 | return(100) +0.091 | acc gain over source(100) +0.83 pts | actions [6, 2, 5, 5, 7] | 297s
+ep   900 | eps 0.47 | return(100) +0.180 | acc gain over source(100) +1.01 pts | actions [7, 2, 8, 2, 6] | 315s
+ep   950 | eps 0.44 | return(100) +0.210 | acc gain over source(100) +1.11 pts | actions [5, 2, 3, 7, 8] | 332s
+ep  1000 | eps 0.41 | return(100) +0.190 | acc gain over source(100) +1.31 pts | actions [10, 7, 2, 3, 3] | 350s
+ep  1050 | eps 0.38 | return(100) +0.199 | acc gain over source(100) +1.29 pts | actions [5, 3, 3, 4, 10] | 367s
+ep  1100 | eps 0.35 | return(100) +0.259 | acc gain over source(100) +1.55 pts | actions [9, 5, 4, 3, 4] | 385s
+ep  1150 | eps 0.32 | return(100) +0.210 | acc gain over source(100) +1.18 pts | actions [10, 3, 5, 4, 3] | 402s
+ep  1200 | eps 0.29 | return(100) +0.158 | acc gain over source(100) +0.77 pts | actions [9, 8, 2, 2, 4] | 420s
+ep  1250 | eps 0.26 | return(100) +0.230 | acc gain over source(100) +1.25 pts | actions [9, 5, 2, 5, 4] | 437s
+ep  1300 | eps 0.23 | return(100) +0.244 | acc gain over source(100) +1.21 pts | actions [10, 2, 1, 3, 9] | 455s
+ep  1350 | eps 0.20 | return(100) +0.246 | acc gain over source(100) +1.35 pts | actions [9, 3, 3, 6, 4] | 472s
+ep  1400 | eps 0.17 | return(100) +0.205 | acc gain over source(100) +1.15 pts | actions [6, 5, 4, 3, 7] | 490s
+ep  1450 | eps 0.14 | return(100) +0.301 | acc gain over source(100) +1.37 pts | actions [7, 3, 6, 1, 8] | 507s
+ep  1500 | eps 0.11 | return(100) +0.381 | acc gain over source(100) +1.69 pts | actions [9, 5, 2, 4, 5] | 525s
+ep  1550 | eps 0.08 | return(100) +0.300 | acc gain over source(100) +1.39 pts | actions [9, 2, 4, 6, 4] | 542s
+ep  1600 | eps 0.05 | return(100) +0.329 | acc gain over source(100) +1.74 pts | actions [4, 1, 3, 8, 9] | 560s
+ep  1650 | eps 0.05 | return(100) +0.298 | acc gain over source(100) +1.63 pts | actions [8, 1, 6, 5, 5] | 577s
+ep  1700 | eps 0.05 | return(100) +0.251 | acc gain over source(100) +1.20 pts | actions [9, 2, 3, 7, 4] | 595s
+ep  1750 | eps 0.05 | return(100) +0.351 | acc gain over source(100) +1.61 pts | actions [7, 4, 2, 3, 9] | 612s
+ep  1800 | eps 0.05 | return(100) +0.416 | acc gain over source(100) +1.98 pts | actions [5, 1, 5, 3, 11] | 630s
+ep  1850 | eps 0.05 | return(100) +0.389 | acc gain over source(100) +1.85 pts | actions [9, 2, 5, 5, 4] | 647s
+ep  1900 | eps 0.05 | return(100) +0.322 | acc gain over source(100) +1.62 pts | actions [6, 4, 1, 3, 11] | 665s
+ep  1950 | eps 0.05 | return(100) +0.253 | acc gain over source(100) +1.38 pts | actions [6, 0, 3, 2, 14] | 682s
+ep  2000 | eps 0.05 | return(100) +0.256 | acc gain over source(100) +1.39 pts | actions [4, 4, 4, 4, 9] | 700s
+ep  2050 | eps 0.05 | return(100) +0.278 | acc gain over source(100) +1.35 pts | actions [11, 6, 1, 3, 4] | 717s
+ep  2100 | eps 0.05 | return(100) +0.261 | acc gain over source(100) +1.18 pts | actions [12, 1, 2, 1, 9] | 735s
+ep  2150 | eps 0.05 | return(100) +0.249 | acc gain over source(100) +1.17 pts | actions [5, 6, 4, 2, 8] | 752s
+ep  2200 | eps 0.05 | return(100) +0.278 | acc gain over source(100) +1.52 pts | actions [7, 2, 2, 8, 6] | 770s
+ep  2250 | eps 0.05 | return(100) +0.307 | acc gain over source(100) +1.53 pts | actions [4, 1, 6, 4, 10] | 787s
+ep  2300 | eps 0.05 | return(100) +0.330 | acc gain over source(100) +1.37 pts | actions [9, 2, 0, 1, 13] | 804s
+ep  2350 | eps 0.05 | return(100) +0.375 | acc gain over source(100) +1.63 pts | actions [9, 6, 2, 1, 7] | 822s
+ep  2400 | eps 0.05 | return(100) +0.429 | acc gain over source(100) +1.84 pts | actions [18, 0, 1, 0, 6] | 839s
+ep  2450 | eps 0.05 | return(100) +0.427 | acc gain over source(100) +1.93 pts | actions [7, 4, 4, 4, 6] | 857s
+ep  2500 | eps 0.05 | return(100) +0.373 | acc gain over source(100) +1.74 pts | actions [7, 3, 3, 2, 10] | 874s
+ep  2550 | eps 0.05 | return(100) +0.387 | acc gain over source(100) +1.64 pts | actions [5, 1, 2, 1, 16] | 892s
+ep  2600 | eps 0.05 | return(100) +0.338 | acc gain over source(100) +1.52 pts | actions [6, 1, 1, 3, 14] | 909s
+ep  2650 | eps 0.05 | return(100) +0.234 | acc gain over source(100) +1.26 pts | actions [9, 3, 4, 4, 5] | 927s
+ep  2700 | eps 0.05 | return(100) +0.286 | acc gain over source(100) +1.53 pts | actions [5, 2, 0, 1, 17] | 944s
+ep  2750 | eps 0.05 | return(100) +0.370 | acc gain over source(100) +1.61 pts | actions [8, 2, 2, 2, 11] | 962s
+ep  2800 | eps 0.05 | return(100) +0.380 | acc gain over source(100) +1.69 pts | actions [9, 5, 0, 7, 4] | 979s
+ep  2850 | eps 0.05 | return(100) +0.380 | acc gain over source(100) +1.91 pts | actions [8, 0, 3, 8, 6] | 997s
+ep  2900 | eps 0.05 | return(100) +0.331 | acc gain over source(100) +1.46 pts | actions [6, 7, 2, 3, 7] | 1014s
+ep  2950 | eps 0.05 | return(100) +0.256 | acc gain over source(100) +1.13 pts | actions [8, 1, 4, 7, 5] | 1031s
+ep  3000 | eps 0.05 | return(100) +0.310 | acc gain over source(100) +1.62 pts | actions [4, 1, 3, 5, 12] | 1049s
+saved agents/bandit_ckpt3407_lam0.01_prob_s0.pt and results/bandit_ckpt3407_lam0.01_prob_s0_log.csv
+held-out videos: 114 | checkpoint 3407 | T=25 | budget=12
+  done: Skip (source) (99s)
+  done: Audio-BN (K) (200s)
+  done: Joint-BN (K) (301s)
+  done: Joint-BN (no budget) (404s)
+  done: Random (505s)
+  done: Oracle: reset on change (K) (606s)
+  done: bandit_lam0.01_prob_s0 (706s)
+  done: dqn_lam0.01_prob_s0 (807s)
+
+policy                                  acc %   gain  +-95%  return upd/ep |   clean   audio  visual    both | action counts ['Skip', 'Audio-BN', 'Visual-BN', 'Joint-BN', 'Reset']
+Skip (source)                           77.35  +0.00   0.00  +0.000    0.0 |   +0.00   +0.00   +0.00   +0.00 | [7500, 0, 0, 0, 0]
+Audio-BN (K)                            78.83  +1.49   0.37  +0.252   12.0 |   -1.53   +1.60   +0.99   +4.50 | [3900, 3600, 0, 0, 0]
+Joint-BN (K)                            78.32  +0.97   0.47  +0.122   12.0 |   -2.64   -1.52   +1.96   +5.59 | [3900, 0, 0, 3600, 0]
+Joint-BN (no budget)                    80.23  +2.89   0.49  +0.472   25.0 |   -2.01   +1.31   +3.02   +8.56 | [0, 0, 0, 7500, 0]
+Random                                  78.65  +1.30   0.26  +0.207   11.9 |   -0.48   +0.89   +1.08   +3.46 | [2014, 1188, 1236, 1149, 1913]
+Oracle: reset on change (K)             79.93  +2.58   0.36  +0.529   11.7 |   -0.30   +1.67   +2.17   +6.34 | [3307, 1189, 0, 2329, 675]
+bandit_lam0.01_prob_s0                  79.42  +2.08   0.34  +0.437    8.2 |   -0.40   +0.74   +2.01   +5.54 | [4266, 432, 933, 1100, 769]
+dqn_lam0.01_prob_s0                     79.48  +2.13   0.37  +0.438    9.4 |   -0.74   +0.76   +2.05   +5.99 | [2818, 1074, 546, 1202, 1860]
+
+per-episode results saved to results/eval_ckpt3407.csv
+gain and regime columns: accuracy gain over the source model, in points.
+Oracle uses the hidden regime: a reference, not a fair competitor.
+checkpoints: [np.int64(42), np.int64(123), np.int64(2024), np.int64(2025), np.int64(3407)]   episodes per checkpoint and policy: 300
+
+Table 1. Mean over 5 checkpoints (+- 95% CI across checkpoints)
+policy                                 acc gain (pts)           return  updates/ep
+Skip (source)                         +0.00 +-  0.00    +0.000 +- 0.000         0.0
+Random                                +1.42 +-  0.46    +0.236 +- 0.116        11.9
+Joint-BN (K)                          +1.58 +-  1.08    +0.274 +- 0.270        12.0
+Audio-BN (K)                          +1.99 +-  0.96    +0.377 +- 0.239        12.0
+bandit_lam0.01_prob_s0                +2.06 +-  0.39    +0.438 +- 0.105         7.6
+dqn_lam0.01_prob_s0                   +2.18 +-  0.40    +0.454 +- 0.110         9.0
+Oracle: reset on change (K)           +2.49 +-  0.45    +0.506 +- 0.113        11.7
+Joint-BN (no budget)                  +3.30 +-  1.08    +0.575 +- 0.270        25.0
+
+Table 2. Paired difference: dqn_lam0.01_prob_s0 minus other policy
+other policy                          gain diff (pts)      return diff  DQN better in
+Skip (source)                         +2.18 +-  0.40    +0.454 +- 0.110   5/5 ckpts
+Random                                +0.76 +-  0.14    +0.218 +- 0.035   5/5 ckpts
+Joint-BN (K)                          +0.60 +-  0.73    +0.180 +- 0.175   4/5 ckpts
+Audio-BN (K)                          +0.19 +-  0.59    +0.077 +- 0.139   3/5 ckpts
+bandit_lam0.01_prob_s0                +0.12 +-  0.17    +0.016 +- 0.042   4/5 ckpts
+Oracle: reset on change (K)           -0.31 +-  0.22    -0.052 +- 0.059   1/5 ckpts
+Joint-BN (no budget)                  -1.12 +-  0.74    -0.121 +- 0.177   1/5 ckpts
+
+A difference is clearly real when its interval does not include 0.
+Return = accuracy gain over source per step, summed over the episode, minus lambda per BN update.
+
+saved results/summary.txt

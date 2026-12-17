@@ -1,0 +1,12 @@
+Lambda sweep, held-out videos, checkpoints [42, 123] (mean over checkpoints)
+policy                            acc gain (pts)  updates/ep
+DQN, lambda = 0                            +2.26         9.7
+DQN, lambda = 0.005                        +2.35         8.6
+DQN, lambda = 0.01                         +2.27         8.9
+DQN, lambda = 0.02                         +2.34         7.8
+DQN, lambda = 0.05                         +2.09         5.0
+Random                                     +1.63        11.9
+Joint-BN (K)                               +2.10        12.0
+Audio-BN (K)                               +2.34        12.0
+Oracle: reset on change (K)                +2.68        11.7
+Joint-BN (no budget)                       +3.78        25.0
